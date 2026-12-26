@@ -147,7 +147,7 @@ October 2018 – December 2022
 
 - **LinkedIn:** [Adeel Ahmed](https://linkedin.com/in/adeelahmed24)
 - **Email:** adeelahmedabbasi22@gmail.com
-- **GitHub:** [Your GitHub Profile URL]
+- **GitHub:** [Adeel-Ahmd](https://github.com/Adeel-Ahmd)
 
 ---
 
